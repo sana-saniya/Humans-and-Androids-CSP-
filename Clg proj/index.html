@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Humans & Androids</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <!-- Header Section -->
+    <header>
+      <div class="header-wrap">
+        <img src="images/logo.jpg" alt="College Logo" />
+        <div>
+          <h1><b>Humans and Androids: A Digital Habit Survey</b></h1>
+          <h2>Geethanjali Institute of Science & Technology, Nellore</h2>
+          <h3>Department of Computer Science and Engineering</h3>
+        </div>
+      </div>
+    </header>
+    <nav>
+      <div class="logo">Humans & Androids</div>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#week">Week Reviews</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#feedback">Feedback</a></li>
+        <li><a href="#conclusions">Conclusion</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero" id="home">
+      <h1>Humans and Androids : A Digital Habit Survey</h1>
+    </section>
+
+    <section class="intro" id="introduction">
+      <h2>Introduction</h2>
+      <hr />
+
+      <p>
+        In today’s fast-paced digital era, Android devices have become an
+        inseparable part of daily life across all age groups. "Humans &
+        Androids: A Digital Habit Survey" is a comprehensive exploration aimed
+        at understanding how different generations—from young children to the
+        elderly—interact with their smartphones. Over the span of 8 weeks, we
+        explored usage patterns, favorite apps, and screen-time habits of
+        diverse user groups. This project not only highlights age-wise digital
+        trends but also raises awareness about balanced tech usage in a fun,
+        visual, and informative way.
+      </p>
+    </section>
+
+    <section id="week" class="week-review-dropdown-section">
+      <h2>Week Reviews</h2>
+
+      <select
+        id="weekSelect"
+        class="week-review-dropdown"
+        onchange="showWeekContent()"
+      >
+        <option value="">-- Select a Week --</option>
+        <option value="week1">Week 1 - Primary School Students</option>
+        <option value="week2">Week 2 - High School Students</option>
+        <option value="week3">Week 3 - Young Adults</option>
+        <option value="week4">Week 4 - Mid-Aged Professionals</option>
+        <option value="week5">Week 5 - Elderly People</option>
+        <option value="week6">Week 6 - House wives</option>
+        <option value="week7">Week 7 - Data Analysis</option>
+        <option value="week8">Week 8 - Website Development</option>
+      </select>
+
+      <div id="weekContent" class="week-review-content">
+        <p>Select a week to see the review content.</p>
+      </div>
+    </section>
+    <script>
+      const weekData = {
+        week1: `
+    <section class="week-section">
+      <h2>Week 1 - Primary School Students</h2>
+      <p class="week-description">
+        We visited local primary schools to interact with young students and observe their exposure to Android devices. 
+        Engaged them in storytelling sessions around safe digital behavior and demonstrated fun, educational apps that encourage creativity. 
+        We also spoke with teachers about monitoring digital habits at an early age.
+      </p>
+      <div class="week-image">
+        <img src="images/primary schl .png" alt="Week 1 - Primary School Visit">
+        <img src="images/primary 1.jpg" alt="Week 1 - Primary School Visit">
+
+      </div>
+    </section>
+  `,
+        week2: `
+    <section class="week-section">
+      <h2>Week 2 - High School Students</h2>
+      <p class="week-description">
+        Conducted a survey among high school students to understand their app preferences and screen time distribution. 
+        Held interactive discussions on maintaining a balance between academic and leisure usage. 
+        The feedback indicated a significant tilt toward entertainment, highlighting the need for better digital discipline.
+      </p>
+      <div class="week-image">
+        <img src="images/high school.png" alt="Week 2 - High School Visit">
+        <img src="images/high schl 1.jpg" alt="Week 2 - High School Visit">
+      </div>
+    </section>
+  `,
+        week3: `
+    <section class="week-section">
+      <h2>Week 3 - Young Adults</h2>
+      <p class="week-description">
+        Engaged with young working professionals to explore their digital routines. 
+        Discussions focused on productivity apps, time-tracking habits, and efforts to reduce digital distractions during work. 
+        Many expressed a desire for better control over notifications and social media consumption.
+      </p>
+      <div class="week-image">
+        <img src="images/youth.png" alt="Week 3 - Young Adults">
+        <img src="images/inter students.jpg" alt="Week 2 - High School Visit">
+      </div>
+    </section>
+  `,
+        week4: `
+    <section class="week-section">
+      <h2>Week 4 - Mid-Aged Professionals</h2>
+      <p class="week-description">
+        Met with mid- aged professionals and explored how Android devices impact their productivity and mental well-being. 
+        While many appreciated apps for note-taking, collaboration, and meditation, others admitted struggling with constant digital interruptions. 
+        We also discussed how these tools aid in upskilling and career development.
+      </p>
+      <div class="week-image">
+        <img src="images/working proffesionals.png" alt="Week 4 - Professionals">
+        <img src="images/working prof 3.jpg" alt="Week 2 - High School Visit">
+      </div>
+    </section>
+  `,
+        week5: `
+    <section class="week-section">
+      <h2>Week 5 - Elderly People</h2>
+      <p class="week-description">
+        Visited retirement homes and senior citizens in local communities to understand their comfort and challenges with Android smartphones. 
+        Most used phones for video calls with family and religious content. Some were unaware of health tracking features, which we introduced through live demos.
+      </p>
+      <div class="week-image">
+        <img src="images/week5.png" alt="Week 5 - Elderly People">
+        <img src="images/old2.jpg" alt="Week 5 - Elderly people">
+      </div>
+    </section>
+  `,
+        week6: `
+    <section class="week-section">
+      <h2>Week 6 - HouseWives and Neighbourhood</h2>
+      <p class="week-description">
+        Walked around the neighborhood to interact with a diverse group including homemakers, shopkeepers, students, and delivery workers. 
+        Their digital habits varied widely, with most relying on Android phones for daily utility, entertainment, and navigation. 
+        The week provided insight into real-life usage outside traditional demographics.
+      </p>
+      <div class="week-image">
+        <img src="images/housewife.png" alt="Week 6 - Public Interaction">
+        <img src="images/housewife2.jpg" alt="Week 6 - public Interaction">
+      </div>
+    </section>
+  `,
+        week7: `
+    <section class="week-section">
+      <h2>Week 7 - Data Analysis</h2>
+      <p class="week-description">
+        Consolidated the survey responses and observations gathered over the past six weeks. 
+        Used data visualization tools to identify behavioral patterns, screen time preferences, and app dependency. 
+        Generated comparative charts across age groups to highlight areas needing intervention or awareness.
+      </p>
+      <div class="week-image">
+        <img src="images/graph analysis.png" alt="Week 7 - Data Analysis">
+      </div>
+    </section>
+  `,
+        week8: `
+    <section class="week-section">
+      <h2>Week 8 - Website Development</h2>
+      <p class="week-description">
+        Developed this dynamic website to document and present all the research findings. 
+        Included weekly reviews, photos from the field, and analytical insights for a holistic view of Android usage across demographics. 
+        Also integrated a feedback section to let you know about the responses from viewers like you.
+      </p>
+     
+    </section>
+  `,
+      };
+
+      function showWeekContent() {
+        const selectedWeek = document.getElementById("weekSelect").value;
+        const weekDiv = document.getElementById("weekContent");
+        weekDiv.innerHTML =
+          weekData[selectedWeek] ||
+          "<p>Please select a valid week to view content.</p>";
+      }
+    </script>
+
+    <section class="galleryy" id="gallery">
+      <h2>Survey Photo Gallery</h2>
+      <hr />
+      <div class="gallery">
+        <img src="images/primary 1.jpg" alt="Survey 1" />
+        <img src="images/primary 2.jpg" alt="Survey 2" />
+        <img src="images/primary 3.jpg" alt="Survey 3" />
+        <img src="images/high schl 1.jpg" alt="Survey 4" />
+        <img src="images/inter students.jpg" alt="Survey 5" />
+        <img src="images/inter students 1.jpg" alt="Survey 6" />
+        <img src="images/interstudent2.jpg" alt="Survey 7" />
+        <img src="images/head.jpg" alt="Survey 8" />
+        <img src="images/working prof 3.jpg" alt="Survey 9" />
+        <img src="images/working pref 2.jpg" alt="Survey 10" />
+        <img src="images/working prof1.jpg" alt="Survey 11" />
+        <img src="images/working prof 4.jpg" alt="Survey 12" />
+        <img src="images/old.jpg" alt="Survey 13" />
+        <img src="images/old2.jpg" alt="survey 14" />
+        <img src="images/random.jpg" alt="survey 15" />
+        <img src="images/housewife2.jpg" alt="survey 16" />
+        <img src="images/housewife3.jpg" alt="survey 17" />
+      </div>
+    </section>
+
+    <section id="feedback">
+      <h2>What People Said</h2>
+      <div class="feedback">
+        <blockquote>
+          "This project was truly eye-opening as it made us aware of important
+          digital safety measures that we often overlook!"
+        </blockquote>
+        <blockquote>
+          "I didn't realize how much I rely on my phone it highlighted the need
+          for digital literacy."
+        </blockquote>
+        <blockquote>"Great initiative to explore digital habits."</blockquote>
+      </div>
+    </section>
+
+    <section class="conclusion-wrap" id="conclusions">
+      <h2>Conclusion</h2>
+      <hr />
+      <p>
+        Our 8-week journey through the "Humans & Androids: A Digital Habit
+        Survey" revealed how Android devices have seamlessly integrated into the
+        lives of people across all age groups — from playful learners to busy
+        professionals and wise elders. While younger users showed high
+        engagement with learning and entertainment apps, older generations
+        embraced Androids primarily for connection and simplicity. This project
+        highlights the need for better digital literacy, simpler app design, and
+        more awareness about balanced screen time. Let’s use Androids to
+        empower, not overwhelm.
+      </p>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+      <div class="footer-wrap">
+        <p><strong>Under the Guidance of Dr. R. Rajani Mam </strong></p>
+        <div class="team-members">
+          <div class="member">
+            <p>Shaik. Sana Saniya Banu - 232U1A05F3</p>
+            <p>Shaik. Mehek - 232U1A05E9</p>
+          </div>
+          <div class="member">
+            <p>Shaik. Reshma - 232U1A05F2</p>
+            <p>Shaik. Karishma - 232U1A05E7</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

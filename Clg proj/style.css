@@ -1,0 +1,322 @@
+/* General Reset and Fonts */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  color: #021c39;
+}
+
+/* Navigation Bar */
+nav {
+  background-color: #002349;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(255, 215, 0, 0.2);
+}
+
+nav .logo {
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+nav ul li {
+  position: relative;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #f0f0f0;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ffd700;
+}
+
+/* Hero Section */
+.hero {
+  background: url("images/android_clean_hero.jpg") no-repeat center center/cover;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  background: linear-gradient(to right, #ffffff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: transform 0.3s ease, color 0.3s ease;
+  font-weight: 700;
+}
+
+.hero h1:hover {
+  transform: scale(1.1); /* zooms in to 110% */
+  color: #ffffff; /* optional color change on hover */
+}
+
+header {
+  background-color: #002349;
+  padding: 20px;
+}
+
+.header-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.header-wrap img {
+  width: 80px;
+  height: auto;
+}
+
+.header-wrap div h1 {
+  margin: 5px 0;
+  font-size: 29px;
+  color: #ffffff;
+}
+
+.header-wrap div h2 {
+  margin: 5px 0;
+  font-size: 26px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.header-wrap div h3 {
+  margin: 5px 0;
+  font-size: 25px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.intro {
+  font-size: 26px;
+}
+
+.intro hr {
+  margin-bottom: 20px;
+}
+
+.week-review-container {
+  padding: 2rem;
+  background-color: #002349;
+  border: 2px solid #ffd700;
+  border-radius: 10px;
+  margin-top: 2rem;
+  max-width: 8000px;
+  margin-left: auto;
+  margin-right: auto;
+  font-family: Arial, sans-serif;
+}
+
+.week-review-container select {
+  padding: 0.5rem;
+  font-size: 1rem;
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #002349;
+  border-radius: 5px;
+  background-color: #fff;
+  color: #002349;
+}
+
+.week-content {
+  padding: 1rem;
+  border-radius: 5px;
+  background-color: #ffffff;
+  border: 1px solid #ffd700;
+  color: #333;
+}
+
+/* Sections */
+section {
+  padding: 4rem 2rem;
+}
+
+/* Gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 1rem;
+}
+
+.galleryy h2 {
+  font-size: 3rem;
+  background: linear-gradient(to right, #021c39);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border: 2px solid #f9f7fb;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.gallery img:hover {
+  transform: scale(0.9); /* zooms in to 110% */
+  color: #ffffff; /* optional color change on hover */
+}
+/* Feedback */
+.feedback {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.feedback h2 {
+  margin-bottom: 20px;
+}
+
+.feedback blockquote {
+  background-color: #002349;
+  padding: 1rem;
+  color: #f0f0f0;
+  border-left: 5px solid #ffd700;
+  font-style: italic;
+}
+/* Week Reviews Section */
+.week-review-dropdown-section {
+  padding: 4rem 2rem;
+  background-color: #021c39;
+  color: #f0f0f0;
+  text-align: left;
+}
+
+.week-review-dropdown-section h2 {
+  font-size: 2rem;
+  color: #ffffff;
+  margin-bottom: 1.5rem;
+}
+
+.week-review-dropdown {
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #ffd700;
+  border-radius: 5px;
+  background-color: #ffffff;
+  color: #002349;
+  transition: border-color 0.3s ease;
+}
+
+.week-review-dropdown:hover {
+  border-color: #ffd700;
+}
+
+.week-review-content {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background-color: #fff;
+  color: #002349;
+  border-left: 15px solid #ffd700;
+  border-radius: 18px;
+  text-align: left;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.week-section {
+  background-color: #fff;
+  border-radius: 18px;
+  padding: 30px;
+  margin: 10px 0; /* removed auto to stretch full width */
+  width: 100%; /* full width */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  box-sizing: border-box; /* ensures padding stays within width */
+}
+
+.week-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #002349;
+  font-weight: bold;
+}
+
+.week-description {
+  font-size: 1.3rem;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.week-image {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 100px;
+  margin-top: 20px;
+}
+
+.week-image img {
+  max-width: 100%;
+  width: 30%;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.conclusion-wrap {
+  font-size: 26px;
+}
+
+.conclusion-wrap hr {
+  margin-bottom: 20px;
+}
+
+footer {
+  background-color: #002349;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.footer-wrap {
+  max-width: 900px;
+  margin: auto;
+}
+
+.team-members {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.member p {
+  margin: 5px 0;
+  font-size: 14px;
+}
