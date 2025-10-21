@@ -185,7 +185,7 @@ section {
 }
 
 .gallery img:hover {
-  transform: scale(0.9); /* zooms in to 110% */
+  transform: scale(0.97); /* zooms in to 110% */
   color: #ffffff; /* optional color change on hover */
 }
 /* Feedback */
@@ -320,3 +320,4 @@ footer {
   margin: 5px 0;
   font-size: 14px;
 }
+
